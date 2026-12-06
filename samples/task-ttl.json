@@ -1,0 +1,4 @@
+[
+{"from":"client","message":{"jsonrpc":"2.0","id":1,"method":"tasks/get","params":{"taskId":"task-1","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":1,"result":{"resultType":"complete","ttlMs":"soon","status":"working"}}}
+]

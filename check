@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+expect() {
+  want=$1
+  shift
+  python3 -B -m mcp_mrtr_trace_check "$@" >/dev/null 2>&1
+  code=$?
+  [ "$code" -eq "$want" ] || { echo "expected exit $want for: $*, got $code"; fail=1; }
+}
+expect 0 samples/clean_form.json
+expect 0 samples/clean_url.json
+expect 0 samples/clean_task.json
+expect 0 samples/old_version.json
+expect 1 samples/retry-state-changed.json
+expect 1 samples/task-status.json
+expect 2 samples/not_json.txt
+expect 2 samples/missing.json
+expect 2
+expect 2 --bogus
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail
