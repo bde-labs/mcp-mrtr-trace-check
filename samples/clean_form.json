@@ -1,0 +1,6 @@
+[
+{"from":"client","message":{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"book_table","arguments":{},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":1,"result":{"resultType":"input_required","requestState":"opaque-state-1","inputRequests":{"party":{"method":"elicitation/create","params":{"mode":"form","message":"How many people?"}}}}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"book_table","arguments":{},"requestState":"opaque-state-1","inputResponses":{"party":{"action":"accept","content":{"size":2}}},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":2,"result":{"resultType":"complete","content":[{"type":"text","text":"booked"}]}}}
+]
