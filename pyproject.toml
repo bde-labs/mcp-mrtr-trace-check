@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-mrtr-trace-check"
+version = "0.1.0"
+description = "Checks saved MCP traces for retry and task protocol rules."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mcp", "protocol", "trace", "validation"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+mcp-mrtr-trace-check = "mcp_mrtr_trace_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/mcp-mrtr-trace-check"
+Repository = "https://github.com/bde-labs/mcp-mrtr-trace-check"
+Issues = "https://github.com/bde-labs/mcp-mrtr-trace-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["mcp_mrtr_trace_check*"]

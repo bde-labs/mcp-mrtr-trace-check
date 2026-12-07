@@ -1,0 +1,6 @@
+[
+{"from":"client","message":{"jsonrpc":"2.0","id":1,"method":"tasks/update","params":{"taskId":"task-1","inputResponses":{"q":{"action":"accept"}},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":1,"result":{"resultType":"complete"}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":2,"method":"tasks/get","params":{"taskId":"task-1","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":2,"result":{"resultType":"complete","ttlMs":1000,"status":"input_required","inputRequests":{"q":{"method":"elicitation/create","params":{"mode":"form","message":"Which one?"}}}}}}
+]

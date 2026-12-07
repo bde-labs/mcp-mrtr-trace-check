@@ -1,0 +1,5 @@
+[
+{"from":"client","message":{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"t","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":1,"result":{"resultType":"input_required","inputRequests":{"q":{"method":"elicitation/create","params":{"mode":"form","message":"Which one?"}}},"requestState":"A"}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"t","inputResponses":{"q":{"action":"accept"}},"requestState":"B","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"elicitation":{"form":{}}}}}}}
+]

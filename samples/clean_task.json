@@ -1,0 +1,12 @@
+[
+{"from":"client","message":{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"long_job","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":1,"result":{"resultType":"task","task":{"taskId":"task-1","status":"working","ttlMs":60000}}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":2,"method":"tasks/get","params":{"taskId":"task-1","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":2,"result":{"resultType":"complete","status":"working","ttlMs":60000}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":3,"method":"tasks/get","params":{"taskId":"task-1","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":3,"result":{"resultType":"complete","status":"input_required","ttlMs":60000,"inputRequests":{"confirm":{"method":"elicitation/create","params":{"mode":"form","message":"Go on?"}}}}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":4,"method":"tasks/update","params":{"taskId":"task-1","inputResponses":{"confirm":{"action":"accept"}},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":4,"result":{"resultType":"complete"}}},
+{"from":"client","message":{"jsonrpc":"2.0","id":5,"method":"tasks/get","params":{"taskId":"task-1","_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{"extensions":{"io.modelcontextprotocol/tasks":{}},"elicitation":{"form":{}}}}}}},
+{"from":"server","message":{"jsonrpc":"2.0","id":5,"result":{"resultType":"complete","status":"completed","ttlMs":60000,"result":{"content":[],"isError":true}}}}
+]
